@@ -70,10 +70,12 @@ Zustand 스토어 두 개:
 
 ### 실시간 협업 (Yjs)
 
-`features/yjs/`에서 Yjs 문서 동기화를 담당:
+`common/api/yjs/`에서 Yjs 문서 동기화를 담당:
 - `HocuspocusProvider`로 백엔드 `/collaboration` WebSocket에 연결
 - 위젯 상태를 Yjs shared type으로 관리 → 자동 CRDT 병합
 - awareness로 커서 위치 및 사용자 존재감 공유
+
+CRDT 병합은 항상 수렴하지만, 그 결과가 앱의 규칙(예: 순서 배열에 같은 위젯 ID는 하나)을 지키는지는 보장하지 않는다. Yjs 문서를 바꾸는 코드를 작성·수정할 때는 `yjs-crdt` 스킬을 따른다.
 
 ### 위젯 시스템
 
