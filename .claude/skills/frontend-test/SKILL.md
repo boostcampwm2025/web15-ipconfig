@@ -119,6 +119,7 @@ vi.stubGlobal(
 이 프로젝트에서 특히 중요한 테스트 영역:
 
 1. **Yjs CRDT 동작** — 동시성, eventual consistency, 위젯 상태 수렴 (`*.test.ts`)
+   - 두 Y.Doc 동시성 테스트 작성법과 피해야 할 패턴은 `yjs-crdt` 스킬을 따른다.
 2. **위젯 컴포넌트** — props에 따른 렌더링, 사용자 인터랙션 (`*.test.tsx`)
 3. **커스텀 훅** — `useWidget`, `useWorkspace` 등 상태 로직 (`*.test.tsx`)
 4. **폼 컴포넌트** — 랜딩 페이지 워크스페이스 생성/참여 (`*.test.tsx`)

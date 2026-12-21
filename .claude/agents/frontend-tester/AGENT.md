@@ -6,6 +6,7 @@ description: >
   "테스트 작성", "테스트 추가", "이 컴포넌트/훅 테스트", "TDD", "테스트 개선" 등을 요청받으면 이 에이전트를 사용한다.
 skills:
   - frontend-test
+  - yjs-crdt
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 ---
